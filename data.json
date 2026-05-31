@@ -1,0 +1,65 @@
+[
+    {
+        "ma_ct": "CT001",
+        "ten": "Nguyễn Văn An",
+        "so_tran": 30,
+        "ban_thang": 18,
+        "kien_tao": 10,
+        "diem_thanh_tich": 46,
+        "danh_hieu": "Vàng"
+    },
+    {
+        "ma_ct": "CT002",
+        "ten": "Trần Minh Bình",
+        "so_tran": 25,
+        "ban_thang": 8,
+        "kien_tao": 7,
+        "diem_thanh_tich": 23,
+        "danh_hieu": "Bạc"
+    },
+    {
+        "ma_ct": "CT003",
+        "ten": "Lê Hoàng Cường",
+        "so_tran": 20,
+        "ban_thang": 5,
+        "kien_tao": 3,
+        "diem_thanh_tich": 13,
+        "danh_hieu": "Đồng"
+    },
+    {
+        "ma_ct": "CT004",
+        "ten": "Phạm Quốc Dũng",
+        "so_tran": 35,
+        "ban_thang": 22,
+        "kien_tao": 5,
+        "diem_thanh_tich": 49,
+        "danh_hieu": "Vàng"
+    },
+    {
+        "ma_ct": "CT005",
+        "ten": "Vũ Thành Đạt",
+        "so_tran": 18,
+        "ban_thang": 9,
+        "kien_tao": 4,
+        "diem_thanh_tich": 22,
+        "danh_hieu": "Bạc"
+    },
+    {
+        "ma_ct": "CT006",
+        "ten": "Hoàng Minh Khoa",
+        "so_tran": 12,
+        "ban_thang": 3,
+        "kien_tao": 2,
+        "diem_thanh_tich": 8,
+        "danh_hieu": "Đồng"
+    },
+    {
+        "ma_ct": "CT007",
+        "ten": "Đặng Văn Long",
+        "so_tran": 40,
+        "ban_thang": 25,
+        "kien_tao": 12,
+        "diem_thanh_tich": 62,
+        "danh_hieu": "Vàng"
+    }
+]
